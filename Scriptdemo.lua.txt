@@ -1,0 +1,12 @@
+local Rayfield=loadstring(game:HttpGet("https://sirius.menu/rayfield"))()
+
+localWindow =Rayfield: CreateWindow({
+   Name = "My Script",
+   LoadingTitle = "Rayfield UI",
+   LoadingSubtitle = "By Your Name",
+   ConfigurationSaving = {                                     
+      Enabled = True, 
+      FolderName = "My Rayfield",
+      FileName = "Config"                                 
+   }
+})
